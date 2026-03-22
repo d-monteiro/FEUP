@@ -49,7 +49,24 @@ int posLargestElement(queue<char> fila)
  */
 int insertInPosition(queue<char>* queue_ptr, char elem, unsigned int pos)
 { 
-	// Exercise b)
+	if(queue_ptr == NULL || pos < 1 || pos > queue_ptr->size() + 1) return -1;
+
+    queue<char> filacopy = *queue_ptr;
+    queue<char> filacopy2;
+
+    for(int i = 1; i < pos; i++) {
+        filacopy2.push(filacopy.front());
+        filacopy.pop();
+    }
+
+    filacopy2.push(elem);
+
+    while(!filacopy.empty()) {
+        filacopy2.push(filacopy.front());
+        filacopy.pop();
+    }
+    
+    *queue_ptr = filacopy2;
 
 	return 0;	
 }
