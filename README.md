@@ -1,1 +1,10 @@
-# FEUP\n\nRepositório consolidado com o trabalho das cadeiras da FEUP.\n\n- IADP\n- ESDA\n- PROG\n- RCOM
+# FEUP
+
+Repositório com o trabalho das cadeiras da FEUP.
+
+| Cadeira | Descrição |
+|---------|-----------|
+| IADP | Introdução à Análise de Dados com Python |
+| ESDA | Estruturas de Dados |
+| PROG | Programação |
+| RCOM | Redes de Computadores |
