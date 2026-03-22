@@ -3,7 +3,7 @@
 
 int main(){
     int r[30];
-     for (int i = 0; i < 30; i++) {
+    for (int i = 0; i < 30; i++) {
         r[i]=(rand()%6)+1;
         printf("%d\n",r[i]);
     }
